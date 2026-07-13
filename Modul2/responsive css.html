@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Tampilan Desktop */
+body {
+    background-color: lightblue; /* Biru untuk desktop */
+    font-family: Arial, sans-serif;
+}
+
+.judul {
+    text-align: center;
+    font-size: 36px; /* Ukuran besar untuk desktop */
+    color: black;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kolom */
+    gap: 10px;
+    padding: 10px;
+}
+
+.grid-item {
+    background-color: #2196F3;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Responsive untuk Smartphone */
+@media only screen and (max-width: 600px) {
+    body {
+        background-color: lightcoral; /* Merah untuk smartphone */
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr; /* 1 kolom */
+    }
+
+    .judul {
+        font-size: 24px; /* Teks lebih kecil */
+        color: white;
+    }
+
+    .grid-item {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1 class="judul">Responsive Grid Layout</h1>
+
+<div class="grid-container">
+    <div class="grid-item">Item 1</div>
+    <div class="grid-item">Item 2</div>
+    <div class="grid-item">Item 3</div>
+</div>
+
+</body>
+</html>

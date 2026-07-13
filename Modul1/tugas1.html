@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Mahasiswa Baru</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef1ff;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            display: block;
+            margin: 0 auto 15px auto;
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e94;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+        }
+
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            color: #3b5bdb;
+            font-weight: bold;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cfd3f3;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #4c63ff;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background: #3952e0;
+        }
+
+        .footer-text {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .footer-text a {
+            color: #4c63ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Logo -->
+        <img src="logo stitek.jpg" alt="Logo Kampus" class="logo">
+
+        <!-- Judul -->
+        <h1>Formulir Pendaftaran Mahasiswa Baru</h1>
+        <p>Isi data diri Anda dengan lengkap dan benar.</p>
+
+        <!-- Form -->
+        <form action="#" method="post">
+
+            <!-- Data Pribadi -->
+            <fieldset>
+                <legend>DATA PRIBADI</legend>
+
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+
+                <label>Jenis Kelamin *</label><br>
+                <input type="radio" id="pria" name="gender" value="Pria" required>
+                <label for="pria">Pria</label>
+
+                <input type="radio" id="wanita" name="gender" value="Wanita" required>
+                <label for="wanita">Wanita</label>
+
+                <br><br>
+                <label for="alamat">Alamat Lengkap</label>
+                <textarea id="alamat" name="alamat" rows="5" placeholder="Masukkan alamat lengkap"></textarea>
+            </fieldset>
+
+            <!-- Hobi -->
+            <fieldset>
+                <legend>HOBI</legend>
+
+                <label>Pilih Hobi (minimal 2):</label><br>
+
+                <input type="checkbox" id="membaca" name="hobi" value="Membaca">
+                <label for="membaca">Membaca</label>
+
+                <input type="checkbox" id="olahraga" name="hobi" value="Olahraga">
+                <label for="olahraga">Olahraga</label>
+
+                <input type="checkbox" id="musik" name="hobi" value="Musik">
+                <label for="musik">Musik</label>
+
+                <input type="checkbox" id="coding" name="hobi" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="desain" name="hobi" value="Desain">
+                <label for="desain">Desain</label>
+            </fieldset>
+
+            <!-- Jurusan -->
+            <fieldset>
+                <legend>JURUSAN</legend>
+
+                <label for="jurusan">Pilih Jurusan *</label>
+                <select id="jurusan" name="jurusan" required>
+                    <option value="">-- Pilih Jurusan --</option>
+                    <option value="Teknik Informatika">Teknik Informatika</option>
+                    <option value="Manajemen">Manajemen</option>
+                    <option value="Akuntansi">Akuntansi</option>
+                </select>
+            </fieldset>
+
+            <!-- Tombol -->
+            <button type="submit" class="submit-btn">
+                Kirim Pendaftaran
+            </button>
+        </form>
+
+        <!-- Footer -->
+        <p class="footer-text">
+            Informasi lebih lanjut kunjungi 
+            <a href="https://stitek.ac.id/">Website Kampus STITEK</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
