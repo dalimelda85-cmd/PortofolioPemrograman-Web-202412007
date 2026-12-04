@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Slideshow</title>
+    <style>
+        img {
+            width: 500px;
+            height: 300px;
+            object-fit: cover;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2>Galeri Gambar</h2>
+
+    <img id="slideshow-image" src="" alt="Slideshow">
+    <br><br>
+
+    <button onclick="gantiGambar(-1)">Previous</button>
+    <button onclick="gantiGambar(1)">Next</button>
+
+    <script>
+        var gambar = [
+            "https://picsum.photos/id/1015/500/300",
+            "https://picsum.photos/id/1025/500/300",
+            "https://picsum.photos/id/1035/500/300",
+            "https://picsum.photos/id/1045/500/300",
+            "https://picsum.photos/id/1055/500/300"
+        ];
+
+        var indexGambar = 0;
+        var imageElement = document.getElementById("slideshow-image");
+
+        function tampilkanGambar() {
+            imageElement.src = gambar[indexGambar];
+        }
+
+        function gantiGambar(arah) {
+            indexGambar += arah;
+
+            if (indexGambar >= gambar.length) {
+                indexGambar = 0;
+            }
+
+            if (indexGambar < 0) {
+                indexGambar = gambar.length - 1;
+            }
+
+            tampilkanGambar();
+        }
+
+        tampilkanGambar();
+    </script>
+</body>
+</html>
